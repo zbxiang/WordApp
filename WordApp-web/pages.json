@@ -1,0 +1,131 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/login/password-login",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/login/phone-login",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/login/reset-password",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/login/reset-success",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/home",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/home-entry",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/word-entry",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/phrase-entry",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/vocab-entry",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/translate-entry",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/word-training",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/word-definition",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/word-feedback",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		},
+		{
+			"path": "pages/study/group-complete",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "\u5355\u8bcdAPP",
+				"backgroundColor": "#F7F1EA"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "\u5355\u8bcdAPP",
+		"navigationBarBackgroundColor": "#F7F1EA",
+		"backgroundColor": "#F7F1EA"
+	},
+	"uniIdRouter": {}
+}
